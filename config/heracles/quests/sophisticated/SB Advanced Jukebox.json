@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "SB Jukebox"
+  ],
+  "tasks": {
+    "advanced_jukebox_upgrade": {
+      "type": "heracles:item",
+      "item": "sophisticatedbackpacks:advanced_jukebox_upgrade",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 200,
+      "type": "heracles:xp"
+    },
+    "music_disc_13": {
+      "item": {
+        "id": "minecraft:music_disc_13",
+        "count": 1
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Playlists!"
+    },
+    "description": [
+      "Holds /e/12 discs/e/ and supports playlists, shuffle and repeat.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          40,
+          100
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "sophisticatedbackpacks:advanced_jukebox_upgrade",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Advanced Jukebox Upgrade"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

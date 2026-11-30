@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "Diesal Generators"
+  ],
+  "tasks": {
+    "oil_scanner": {
+      "type": "heracles:item",
+      "item": "createdieselgenerators:oil_scanner",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 200,
+      "type": "heracles:xp"
+    },
+    "compass": {
+      "item": {
+        "id": "minecraft:compass",
+        "count": 1
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Black gold"
+    },
+    "description": [
+      "Some chunks have /e/crude oil/e/ deep underground. Use the /e/Oil Scanner/e/ to find out how much oil a chunk holds.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          100,
+          -320
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "createdieselgenerators:oil_scanner",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Finding Oil"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

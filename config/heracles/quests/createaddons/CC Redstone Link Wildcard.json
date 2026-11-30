@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "Create Connected"
+  ],
+  "tasks": {
+    "redstone_link_wildcard": {
+      "type": "heracles:item",
+      "item": "create_connected:redstone_link_wildcard",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 100,
+      "type": "heracles:xp"
+    },
+    "redstone_link": {
+      "item": {
+        "id": "create:redstone_link",
+        "count": 2
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Match any frequency"
+    },
+    "description": [
+      "Put a /e/Redstone Link Wildcard/e/ in a frequency slot and it matches any item there, including an empty slot.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -180,
+          240
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_connected:redstone_link_wildcard",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Redstone Link Wildcard"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

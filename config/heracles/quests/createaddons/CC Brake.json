@@ -1,0 +1,71 @@
+{
+  "dependencies": [
+    "Create Connected"
+  ],
+  "tasks": {
+    "brake": {
+      "type": "heracles:item",
+      "item": "create_connected:brake",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "icon": {
+        "item": {
+          "id": "create_connected:brake",
+          "count": 1
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 150,
+      "type": "heracles:xp"
+    },
+    "redstone": {
+      "item": {
+        "id": "minecraft:redstone",
+        "count": 8
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Stop everything"
+    },
+    "description": [
+      "When powered, the /e/Brake/e/ creates a huge stress load that /c/overstresses and stops/c/ the network.",
+      "",
+      "/7/Craft it, then click the checkmark./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -140,
+          200
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_connected:brake",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Brake"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

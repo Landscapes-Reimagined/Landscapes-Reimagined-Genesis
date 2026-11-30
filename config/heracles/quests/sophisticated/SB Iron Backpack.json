@@ -1,0 +1,64 @@
+{
+  "dependencies": [
+    "SB Copper Backpack"
+  ],
+  "tasks": {
+    "iron_backpack": {
+      "type": "heracles:item",
+      "item": "sophisticatedbackpacks:iron_backpack",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 200,
+      "type": "heracles:xp"
+    },
+    "gold_ingot": {
+      "item": {
+        "id": "minecraft:gold_ingot",
+        "count": 8
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "2 upgrade slots"
+    },
+    "description": [
+      "Upgrade your backpack with iron to make an /e/Iron Backpack/e/. It has more space and /e/2 upgrade slots/e/.",
+      "",
+      "Upgrading a backpack keeps everything inside it."
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          -200,
+          -180
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "sophisticatedbackpacks:iron_backpack",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Iron Backpack"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

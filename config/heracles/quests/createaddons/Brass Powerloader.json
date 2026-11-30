@@ -7,59 +7,35 @@
       "type": "heracles:item",
       "item": "create_power_loader:brass_chunk_loader",
       "amount": 1,
-      "collection": "AUTOMATIC",
-      "title": "",
-      "icon": {
-        "item": {
-          "id": "minecraft:air",
-          "count": 0
-        },
-        "type": "heracles:item"
-      }
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
-    "Brass Block": {
-      "title": "",
-      "icon": {
-        "item": {
-          "id": "minecraft:air",
-          "count": 0
-        },
-        "type": "heracles:item"
-      },
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 400,
+      "type": "heracles:xp"
+    },
+    "brass_block": {
       "item": {
         "id": "create:brass_block",
         "count": 2
       },
       "type": "heracles:item"
-    },
-    "10": {
-      "icon": {
-        "item": {
-          "id": "minecraft:air",
-          "count": 0
-        },
-        "type": "heracles:item"
-      },
-      "xptype": "LEVEL",
-      "amount": 10,
-      "title": "",
-      "type": "heracles:xp"
     }
   },
   "display": {
     "subtitle": {
-      "text": ""
+      "translate": "The upgraded loader"
     },
     "description": [
-      ""
+      "The /e/Brass Chunk Loader/e/ is the advanced version. It can even ride along on contraptions and trains."
     ],
     "groups": {
       "Create Addons": {
         "position": [
-          140,
-          20
+          180,
+          400
         ]
       }
     },
@@ -72,14 +48,15 @@
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
     "title": {
-      "translate": "Brass Powerloader"
+      "translate": "Brass Chunk Loader"
     }
   },
   "settings": {
-    "unlockNotification": false,
     "showDependencyArrow": true,
     "repeatable": false,
+    "autoClaimRewards": false,
     "individual_progress": false,
-    "hidden": "LOCKED"
+    "hidden": "LOCKED",
+    "unlockNotification": false
   }
 }

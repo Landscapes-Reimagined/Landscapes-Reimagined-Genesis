@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "Create Connected"
+  ],
+  "tasks": {
+    "dashboard": {
+      "type": "heracles:item",
+      "item": "create_connected:dashboard",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 200,
+      "type": "heracles:xp"
+    },
+    "electron_tube": {
+      "item": {
+        "id": "create:electron_tube",
+        "count": 2
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "A HUD for your contraption"
+    },
+    "description": [
+      "A small /e/Dashboard/e/ display that shows information on the HUD of players seated in front of it. It's perfect for trains and vehicles.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -100,
+          280
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_connected:dashboard",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Dashboard"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

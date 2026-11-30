@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "Create Connected"
+  ],
+  "tasks": {
+    "brass_gearbox": {
+      "type": "heracles:item",
+      "item": "create_connected:brass_gearbox",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 200,
+      "type": "heracles:xp"
+    },
+    "brass_ingot": {
+      "item": {
+        "id": "create:brass_ingot",
+        "count": 4
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Choose each side's direction"
+    },
+    "description": [
+      "Each of the four sides of a /e/Brass Gearbox/e/ has its own configurable rotation direction.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -140,
+          160
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_connected:brass_gearbox",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Brass Gearbox"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

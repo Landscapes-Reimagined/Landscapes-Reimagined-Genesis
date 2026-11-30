@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "Create Connected"
+  ],
+  "tasks": {
+    "linked_transmitter": {
+      "type": "heracles:item",
+      "item": "create_connected:linked_transmitter",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 150,
+      "type": "heracles:xp"
+    },
+    "redstone_link": {
+      "item": {
+        "id": "create:redstone_link",
+        "count": 2
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Wireless buttons and levers"
+    },
+    "description": [
+      "A compact Redstone Link that attaches to /e/buttons, levers and linked levers/e/ to send wireless redstone without taking up an extra block.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -220,
+          240
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_connected:linked_transmitter",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Linked Transmitter"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

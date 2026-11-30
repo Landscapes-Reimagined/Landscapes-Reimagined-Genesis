@@ -1,0 +1,64 @@
+{
+  "dependencies": [
+    "SS Intro"
+  ],
+  "tasks": {
+    "controller": {
+      "type": "heracles:item",
+      "item": "sophisticatedstorage:controller",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 400,
+      "type": "heracles:xp"
+    },
+    "diamond": {
+      "item": {
+        "id": "minecraft:diamond",
+        "count": 4
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "One storage to rule them all"
+    },
+    "description": [
+      "The /e/Controller/e/ combines every storage block connected to it into one inventory, within 15 blocks in any direction.",
+      "",
+      "Right-click it with a stack to insert it, or /e/double-right-click/e/ to deposit every matching item from your inventory."
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          120,
+          -60
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "sophisticatedstorage:controller",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Storage Controller"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

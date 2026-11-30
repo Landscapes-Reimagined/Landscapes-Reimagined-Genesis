@@ -1,0 +1,74 @@
+{
+  "dependencies": [
+    "High Logistics"
+  ],
+  "tasks": {
+    "Create Decoration": {
+      "type": "heracles:item",
+      "item": "create:industrial_iron_window",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "icon": {
+        "item": {
+          "id": "create:industrial_iron_window",
+          "count": 1
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 100,
+      "type": "heracles:xp"
+    },
+    "glass": {
+      "item": {
+        "id": "minecraft:glass",
+        "count": 16
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Fresh building blocks"
+    },
+    "description": [
+      "Create 6.0 also added new building blocks:",
+      "• /e/Cherry and Bamboo Windows/e/",
+      "• /e/Industrial Iron Windows/e/",
+      "• /e/Weathered Iron/e/ blocks and windows",
+      "",
+      "Craft any of them, then click the checkmark."
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          40,
+          80
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create:industrial_iron_window_pane",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "New Windows & Weathered Iron"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

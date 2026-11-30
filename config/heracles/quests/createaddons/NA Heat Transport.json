@@ -1,0 +1,74 @@
+{
+  "dependencies": [
+    "NA Solar Heating"
+  ],
+  "tasks": {
+    "heat_pump": {
+      "type": "heracles:item",
+      "item": "create_new_age:heat_pump",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 300,
+      "type": "heracles:xp"
+    },
+    "copper_ingot": {
+      "item": {
+        "id": "minecraft:copper_ingot",
+        "count": 16
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Move the heat"
+    },
+    "description": [
+      "Heat travels through /e/Heat Pipes/e/, which share heat with the pipes next to them.",
+      "",
+      "A /e/Heat Pump/e/ moves heat from its front face to its back face, so you can push heat in one direction.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -220,
+          -40
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_new_age:heat_pump",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Heat Pipes & Pumps"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "Create Connected"
+  ],
+  "tasks": {
+    "control_chip": {
+      "type": "heracles:item",
+      "item": "create_connected:control_chip",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 150,
+      "type": "heracles:xp"
+    },
+    "electron_tube": {
+      "item": {
+        "id": "create:electron_tube",
+        "count": 2
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Programmable logic"
+    },
+    "description": [
+      "The /e/Control Chip/e/ is a crafting ingredient for the Sequenced Pulse Generator.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -300,
+          240
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_connected:control_chip",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Control Chip"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

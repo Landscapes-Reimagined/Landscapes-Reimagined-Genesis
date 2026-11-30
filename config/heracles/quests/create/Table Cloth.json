@@ -1,0 +1,73 @@
+{
+  "dependencies": [
+    "Stock Ticker"
+  ],
+  "tasks": {
+    "cloth": {
+      "type": "heracles:item",
+      "item": "create:white_table_cloth",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "icon": {
+        "item": {
+          "id": "create:white_table_cloth",
+          "count": 1
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 300,
+      "type": "heracles:xp"
+    },
+    "emerald": {
+      "item": {
+        "id": "minecraft:emerald",
+        "count": 8
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Open for business"
+    },
+    "description": [
+      "/e/Table Cloths/e/ come in many colours and materials. Put items on them as a display, or use them to run a /e/shop/e/ connected to a Stock Keeper.",
+      "",
+      "Customers browse the table, take a shopping list and pay at the counter, and the stock keeper delivers their order.",
+      "",
+      "Craft a table cloth, then click the checkmark."
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          160,
+          200
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create:white_table_cloth",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Table Cloths & Shops"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

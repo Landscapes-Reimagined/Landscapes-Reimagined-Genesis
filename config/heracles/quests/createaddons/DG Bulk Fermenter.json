@@ -1,0 +1,61 @@
+{
+  "dependencies": [
+    "Fuel Sources"
+  ],
+  "tasks": {
+    "read": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "ethanol_bucket": {
+      "item": {
+        "id": "createdieselgenerators:ethanol_bucket",
+        "count": 2
+      },
+      "type": "heracles:item"
+    },
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 300,
+      "type": "heracles:xp"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Fermentation at scale"
+    },
+    "description": [
+      "The /e/Bulk Fermenter/e/ is a multiblock that ferments in bulk. It needs only one heat source, and holds up to 1,000mb per tank for each fluid type.",
+      "",
+      "/7/Craft it, then click the checkmark./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          140,
+          -360
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "createdieselgenerators:basin_lid",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Bulk Fermenter"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

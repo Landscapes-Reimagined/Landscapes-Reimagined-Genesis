@@ -1,0 +1,64 @@
+{
+  "dependencies": [
+    "CEI Liquid Experience"
+  ],
+  "tasks": {
+    "read": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 200,
+      "type": "heracles:xp"
+    },
+    "experience_nugget": {
+      "item": {
+        "id": "create:experience_nugget",
+        "count": 27
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Small tweaks, big farms"
+    },
+    "description": [
+      "Enchantment Industry also changes some of Create's machines:",
+      "• Kills by a /e/Deployer/e/ or /e/Crushing Wheel/e/ drop experience nuggets",
+      "• A Deployer holding a sword with /e/Sweeping Edge/e/ gets the sweep bonus",
+      "• Items with /e/Mending/e/ can be repaired on a belt by spouting liquid experience onto them",
+      "",
+      "Click the checkmark once you've read this."
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          140,
+          -40
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create:deployer",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Experience Automation Tricks"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

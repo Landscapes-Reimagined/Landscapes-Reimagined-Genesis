@@ -1,0 +1,74 @@
+{
+  "dependencies": [
+    "CEI Liquid Experience"
+  ],
+  "tasks": {
+    "experience_hatch": {
+      "type": "heracles:item",
+      "item": "create_enchantment_industry:experience_hatch",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "fluid_tank": {
+      "item": {
+        "id": "create:fluid_tank",
+        "count": 2
+      },
+      "type": "heracles:item"
+    },
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 150,
+      "type": "heracles:xp"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Deposit and withdraw your own XP"
+    },
+    "description": [
+      "The /e/Experience Hatch/e/ connects to a fluid tank so you can /e/pour your own experience in/e/, or take it back out, directly.",
+      "",
+      "It's a handy experience bank, and a quick way to fill your first tank.",
+      "",
+      "Craft one to complete this quest."
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          180,
+          -119
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_enchantment_industry:experience_hatch",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Experience Hatch"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

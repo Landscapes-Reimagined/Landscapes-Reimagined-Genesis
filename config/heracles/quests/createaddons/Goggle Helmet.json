@@ -2,50 +2,50 @@
   "dependencies": [
     "Create Goggles"
   ],
-  "tasks": {},
+  "tasks": {
+    "goggle_diamond_helmet": {
+      "type": "heracles:item",
+      "item": "creategoggles:goggle_diamond_helmet",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
   "rewards": {
     "xp": {
-      "icon": {
-        "item": {
-          "id": "minecraft:air",
-          "count": 0
-        },
-        "type": "heracles:item"
-      },
       "xptype": "POINTS",
-      "amount": 10,
-      "title": "",
+      "amount": 200,
       "type": "heracles:xp"
     },
-    "diamonds": {
-      "title": "",
-      "icon": {
-        "item": {
-          "id": "minecraft:air",
-          "count": 0
-        },
-        "type": "heracles:item"
-      },
+    "diamond": {
       "item": {
-        "id": "minecraft:diamond_ore",
-        "count": 2
+        "id": "minecraft:diamond",
+        "count": 3
       },
       "type": "heracles:item"
     }
   },
   "display": {
     "subtitle": {
-      "text": ""
+      "translate": "Helmet + goggles"
     },
     "description": [
-      "This Goggle Helmet will allow you to both wear",
-      "create googles and a helmet at the same time."
+      "A /e/Goggle Helmet/e/ gives you a helmet's protection and goggle info at the same time.",
+      "",
+      "Craft one to complete this quest."
     ],
     "groups": {
       "Create Addons": {
         "position": [
-          -20,
-          -20
+          140,
+          240
         ]
       }
     },
@@ -65,10 +65,11 @@
     }
   },
   "settings": {
-    "unlockNotification": false,
-    "showDependencyArrow": false,
+    "showDependencyArrow": true,
     "repeatable": false,
+    "autoClaimRewards": false,
     "individual_progress": false,
-    "hidden": "LOCKED"
+    "hidden": "LOCKED",
+    "unlockNotification": false
   }
 }

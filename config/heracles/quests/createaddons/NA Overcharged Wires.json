@@ -1,0 +1,75 @@
+{
+  "dependencies": [
+    "NA Wiring"
+  ],
+  "tasks": {
+    "overcharged_diamond_wire": {
+      "type": "heracles:item",
+      "item": "create_new_age:overcharged_diamond_wire",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "overcharged_iron": {
+      "item": {
+        "id": "create_new_age:overcharged_iron",
+        "count": 4
+      },
+      "type": "heracles:item"
+    },
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 400,
+      "type": "heracles:xp"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Longer, better wires"
+    },
+    "description": [
+      "Upgrade your wiring with overcharged wires:",
+      "• /e/Overcharged Iron Wire/e/: 32 blocks, medium conductivity",
+      "• /e/Overcharged Golden Wire/e/: 48 blocks, high conductivity",
+      "• /e/Overcharged Diamond Wire/e/: 64 blocks, very high conductivity",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -220,
+          -160
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_new_age:overcharged_diamond_wire",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Overcharged Wires"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

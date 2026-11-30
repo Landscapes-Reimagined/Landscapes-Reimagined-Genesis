@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "NA Thorium"
+  ],
+  "tasks": {
+    "nuclear_fuel": {
+      "type": "heracles:item",
+      "item": "create_new_age:nuclear_fuel",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 500,
+      "type": "heracles:xp"
+    },
+    "precision_mechanism": {
+      "item": {
+        "id": "create:precision_mechanism",
+        "count": 2
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Sequenced into power"
+    },
+    "description": [
+      "Process thorium into /e/Radioactive Thorium/e/, then use sequenced assembly to turn it into /e/Nuclear Fuel/e/. Fuel goes into reactor rods.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -180,
+          0
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_new_age:nuclear_fuel",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Nuclear Fuel"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

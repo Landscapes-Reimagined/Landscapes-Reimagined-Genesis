@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "DG Distillation Tower"
+  ],
+  "tasks": {
+    "diesel_bucket": {
+      "type": "heracles:item",
+      "item": "createdieselgenerators:diesel_bucket",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 400,
+      "type": "heracles:xp"
+    },
+    "biodiesel_bucket": {
+      "item": {
+        "id": "createdieselgenerators:biodiesel_bucket",
+        "count": 2
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "The best fuels"
+    },
+    "description": [
+      "/e/Diesel/e/ and /e/gasoline/e/ are the strongest engine fuels in the mod. Each fuel has its own power, speed and burn rate.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          220,
+          -320
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "createdieselgenerators:diesel_bucket",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Diesel & Gasoline"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "dependencies": [
+    "NA Heat Transport"
+  ],
+  "tasks": {
+    "thorium": {
+      "type": "heracles:item",
+      "item": "create_new_age:thorium",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "iron_ingot": {
+      "item": {
+        "id": "minecraft:iron_ingot",
+        "count": 16
+      },
+      "type": "heracles:item"
+    },
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 400,
+      "type": "heracles:xp"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Nuclear raw material"
+    },
+    "description": [
+      "Mine /e/Thorium Ore/e/ to get /e/Thorium/e/, the raw material for nuclear fuel.",
+      "",
+      "/c/Some thorium items are radioactive./c/ Don't carry them around longer than you need to.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -220,
+          0
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_new_age:thorium",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Thorium"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

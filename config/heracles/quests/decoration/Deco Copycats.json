@@ -1,0 +1,61 @@
+{
+  "dependencies": [],
+  "tasks": {
+    "read": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 50,
+      "type": "heracles:xp"
+    },
+    "zinc_ingot": {
+      "item": {
+        "id": "create:zinc_ingot",
+        "count": 8
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Copycats for every shape"
+    },
+    "description": [
+      "/6/Copycats+/6/ adds dozens of new /e/copycat/e/ shapes for Create. Apply any block to a copycat and it takes on that block's look.",
+      "",
+      "Copycats connect their textures to each other wherever their faces match.",
+      "",
+      "Click the checkmark to begin."
+    ],
+    "groups": {
+      "Decoration": {
+        "position": [
+          -140,
+          160
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "copycats:copycat_block",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Create: Copycats+"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

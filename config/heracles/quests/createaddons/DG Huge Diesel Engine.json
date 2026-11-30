@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "Modular Diesal Engine"
+  ],
+  "tasks": {
+    "huge_diesel_engine": {
+      "type": "heracles:item",
+      "item": "createdieselgenerators:huge_diesel_engine",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 500,
+      "type": "heracles:xp"
+    },
+    "precision_mechanism": {
+      "item": {
+        "id": "create:precision_mechanism",
+        "count": 2
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Industrial-scale power"
+    },
+    "description": [
+      "The /e/Huge Diesel Engine/e/ is a large multiblock engine built around a shaft, for when you need a lot of power.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          260,
+          -400
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "createdieselgenerators:huge_diesel_engine",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Huge Diesel Engine"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

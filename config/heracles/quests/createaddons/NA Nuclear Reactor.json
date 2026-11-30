@@ -1,0 +1,77 @@
+{
+  "dependencies": [
+    "NA Nuclear Fuel"
+  ],
+  "tasks": {
+    "reactor_casing": {
+      "type": "heracles:item",
+      "item": "create_new_age:reactor_casing",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "totem_of_undying": {
+      "item": {
+        "id": "minecraft:totem_of_undying",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 1500,
+      "type": "heracles:xp"
+    },
+    "reactor_casing": {
+      "item": {
+        "id": "create_new_age:reactor_casing",
+        "count": 16
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Enormous heat"
+    },
+    "description": [
+      "Build a reactor:",
+      "• /e/Reactor Rods/e/ burn fuel and produce heat and radiation",
+      "• /e/Fuel Acceptors/e/ feed fuel to the rods",
+      "• /e/Reactor Casing/e/ and /e/Reactor Glass/e/ block radiation",
+      "• /e/Heat Vents/e/ pull heat out into your pipes",
+      "",
+      "/c/Don't let it overheat./c/ A meltdown leaves behind /c/Corium/c/, which is extremely hard to clean up.",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -140,
+          0
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_new_age:reactor_rod",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Nuclear Reactor"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

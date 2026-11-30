@@ -1,0 +1,62 @@
+{
+  "dependencies": [
+    "SS Chest"
+  ],
+  "tasks": {
+    "barrel": {
+      "type": "heracles:item",
+      "item": "sophisticatedstorage:barrel",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "oak_log": {
+      "item": {
+        "id": "minecraft:oak_log",
+        "count": 16
+      },
+      "type": "heracles:item"
+    },
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 100,
+      "type": "heracles:xp"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Chest capacity, block shape"
+    },
+    "description": [
+      "The /e/Sophisticated Barrel/e/ works like the chest, and its look can be customised with different materials."
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          200,
+          -180
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "sophisticatedstorage:barrel",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Wooden Barrel"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

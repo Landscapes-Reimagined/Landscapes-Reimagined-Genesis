@@ -1,0 +1,72 @@
+{
+  "dependencies": [
+    "Travel's Backpacks"
+  ],
+  "tasks": {
+    "white_sleeping_bag": {
+      "type": "heracles:item",
+      "item": "travelersbackpack:white_sleeping_bag",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 100,
+      "type": "heracles:xp"
+    },
+    "white_wool": {
+      "item": {
+        "id": "minecraft:white_wool",
+        "count": 8
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Sleep anywhere"
+    },
+    "description": [
+      "A /e/Sleeping Bag/e/ lets you sleep on the go. Sleeping bags come in all 16 colours.",
+      "",
+      "/7/Craft a white one to complete this quest./7/"
+    ],
+    "groups": {
+      "Travelers Backpacks": {
+        "position": [
+          -400,
+          120
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "travelersbackpack:white_sleeping_bag",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Sleeping Bag"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

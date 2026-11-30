@@ -1,0 +1,74 @@
+{
+  "dependencies": [
+    "CEI Liquid Experience"
+  ],
+  "tasks": {
+    "experience_lantern": {
+      "type": "heracles:item",
+      "item": "create_enchantment_industry:experience_lantern",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 200,
+      "type": "heracles:xp"
+    },
+    "experience_bottle": {
+      "item": {
+        "id": "minecraft:experience_bottle",
+        "count": 8
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Collects nearby experience"
+    },
+    "description": [
+      "The /e/Experience Lantern/e/ absorbs experience orbs around it and stores them as liquid experience.",
+      "",
+      "It works on /e/moving contraptions/e/ too, so you can mount one on a mob-grinding machine.",
+      "",
+      "Craft one to complete this quest."
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          180,
+          -40
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_enchantment_industry:experience_lantern",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Experience Lantern"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "dependencies": [
+    "Create Connected"
+  ],
+  "tasks": {
+    "large_crank_wheel": {
+      "type": "heracles:item",
+      "item": "create_connected:large_crank_wheel",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    },
+    "crank_wheel": {
+      "type": "heracles:item",
+      "item": "create_connected:crank_wheel",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 100,
+      "type": "heracles:xp"
+    },
+    "large_cogwheel": {
+      "item": {
+        "id": "create:large_cogwheel",
+        "count": 2
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "A hand crank with a cog"
+    },
+    "description": [
+      "Small and large /e/Crank Wheels/e/ are hand cranks with a cogwheel built in. They're useful for gear ratios and tight spaces."
+    ],
+    "groups": {
+      "Create Addons": {
+        "position": [
+          -260,
+          160
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create_connected:large_crank_wheel",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Crank Wheels"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": false,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

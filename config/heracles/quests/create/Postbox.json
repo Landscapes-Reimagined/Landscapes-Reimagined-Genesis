@@ -1,0 +1,71 @@
+{
+  "dependencies": [
+    "Packager"
+  ],
+  "tasks": {
+    "postbox": {
+      "type": "heracles:item",
+      "item": "create:white_postbox",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "icon": {
+        "item": {
+          "id": "create:white_postbox",
+          "count": 1
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 300,
+      "type": "heracles:xp"
+    },
+    "railway_casing": {
+      "item": {
+        "id": "create:railway_casing",
+        "count": 2
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Mail by train"
+    },
+    "description": [
+      "Place a /e/Postbox/e/ (any colour) next to a Train Station. Trains stopping there pick up and drop off packages, so your logistics can reach other bases.",
+      "",
+      "Craft a postbox, then click the checkmark."
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          120,
+          80
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "create:white_postbox",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Postbox"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

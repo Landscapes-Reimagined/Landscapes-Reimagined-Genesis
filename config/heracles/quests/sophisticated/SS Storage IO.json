@@ -1,0 +1,75 @@
+{
+  "dependencies": [
+    "SS Storage Link"
+  ],
+  "tasks": {
+    "storage_io": {
+      "type": "heracles:item",
+      "item": "sophisticatedstorage:storage_io",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
+  "rewards": {
+    "hopper": {
+      "item": {
+        "id": "minecraft:hopper",
+        "count": 4
+      },
+      "type": "heracles:item"
+    },
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 250,
+      "type": "heracles:xp"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Automation access points"
+    },
+    "description": [
+      "Connect automation to your network:",
+      "• /e/Storage Input/e/: insert only",
+      "• /e/Storage Output/e/: extract only",
+      "• /e/Storage I/O/e/: both",
+      "",
+      "/7/Craft it to complete this quest./7/"
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          159,
+          -20
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "sophisticatedstorage:storage_io",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Storage Input & Output"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

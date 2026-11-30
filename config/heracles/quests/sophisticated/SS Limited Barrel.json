@@ -1,0 +1,64 @@
+{
+  "dependencies": [
+    "SS Shulker Box"
+  ],
+  "tasks": {
+    "limited_barrel_1": {
+      "type": "heracles:item",
+      "item": "sophisticatedstorage:limited_barrel_1",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "xp": {
+      "xptype": "POINTS",
+      "amount": 150,
+      "type": "heracles:xp"
+    },
+    "barrel": {
+      "item": {
+        "id": "minecraft:barrel",
+        "count": 4
+      },
+      "type": "heracles:item"
+    }
+  },
+  "display": {
+    "subtitle": {
+      "translate": "Few slots, huge stacks"
+    },
+    "description": [
+      "/e/Limited Barrels/e/ have just 1 to 4 slots, but higher tiers raise the /e/stack size/e/ instead of adding slots. Think of them as drawers.",
+      "",
+      "Craft a 1-slot limited barrel to complete this quest."
+    ],
+    "groups": {
+      "Sophisticated": {
+        "position": [
+          280,
+          -180
+        ]
+      }
+    },
+    "icon": {
+      "item": {
+        "id": "sophisticatedstorage:limited_barrel_1",
+        "count": 1
+      },
+      "type": "heracles:item"
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": {
+      "translate": "Limited Barrels"
+    }
+  },
+  "settings": {
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false,
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false
+  }
+}

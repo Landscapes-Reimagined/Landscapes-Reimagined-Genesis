@@ -8,7 +8,6 @@
       "item": "createdieselgenerators:large_diesel_engine",
       "amount": 1,
       "collection": "AUTOMATIC",
-      "title": "",
       "icon": {
         "item": {
           "id": "createdieselgenerators:large_diesel_engine",
@@ -20,27 +19,11 @@
   },
   "rewards": {
     "xp": {
-      "icon": {
-        "item": {
-          "id": "minecraft:air",
-          "count": 0
-        },
-        "type": "heracles:item"
-      },
       "xptype": "POINTS",
-      "amount": 10,
-      "title": "",
+      "amount": 300,
       "type": "heracles:xp"
     },
-    "engine": {
-      "title": "",
-      "icon": {
-        "item": {
-          "id": "createdieselgenerators:large_diesel_engine",
-          "count": 1
-        },
-        "type": "heracles:item"
-      },
+    "large_diesel_engine": {
       "item": {
         "id": "createdieselgenerators:large_diesel_engine",
         "count": 1
@@ -50,22 +33,18 @@
   },
   "display": {
     "subtitle": {
-      "text": ""
+      "translate": "Chain them together"
     },
     "description": [
-      "Similar to the Diesel engine, this can be used to produce ",
-      "kenetic energy in a compact way. One thing different about",
-      "this is that if linked to other modular engines you can have",
-      "the fuel come in one of them and it automatically provide fuel",
-      "to the other, if you close off the top.",
+      "/e/Modular Diesel Engines/e/ link into a row and share a single fuel supply.",
       "",
-      "Check ponder for more info."
+      "They can be fitted with turbochargers too."
     ],
     "groups": {
       "Create Addons": {
         "position": [
-          -100,
-          60
+          220,
+          -400
         ]
       }
     },
@@ -82,10 +61,11 @@
     }
   },
   "settings": {
-    "unlockNotification": false,
     "showDependencyArrow": true,
     "repeatable": false,
+    "autoClaimRewards": false,
     "individual_progress": false,
-    "hidden": "LOCKED"
+    "hidden": "LOCKED",
+    "unlockNotification": false
   }
 }

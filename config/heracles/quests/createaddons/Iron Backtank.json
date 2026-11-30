@@ -2,51 +2,50 @@
   "dependencies": [
     "Create Goggles"
   ],
-  "tasks": {},
+  "tasks": {
+    "diamond_backtank": {
+      "type": "heracles:item",
+      "item": "creategoggles:diamond_backtank",
+      "amount": 1,
+      "collection": "AUTOMATIC",
+      "title": "",
+      "icon": {
+        "item": {
+          "id": "minecraft:air",
+          "count": 0
+        },
+        "type": "heracles:item"
+      }
+    }
+  },
   "rewards": {
     "xp": {
-      "icon": {
-        "item": {
-          "id": "minecraft:air",
-          "count": 0
-        },
-        "type": "heracles:item"
-      },
       "xptype": "POINTS",
-      "amount": 10,
-      "title": "",
+      "amount": 200,
       "type": "heracles:xp"
     },
-    "diamonds": {
-      "title": "",
-      "icon": {
-        "item": {
-          "id": "minecraft:air",
-          "count": 0
-        },
-        "type": "heracles:item"
-      },
+    "diamond": {
       "item": {
-        "id": "minecraft:diamond_ore",
-        "count": 2
+        "id": "minecraft:diamond",
+        "count": 3
       },
       "type": "heracles:item"
     }
   },
   "display": {
     "subtitle": {
-      "text": ""
+      "translate": "Chestplate + backtank"
     },
     "description": [
-      "This diamond backtank will allow you",
-      "to wear a diamond chestplate and a backtank",
-      "at the same time."
+      "A /e/Diamond Backtank/e/ gives you a diamond chestplate's protection and stores air for diving and pneumatic tools.",
+      "",
+      "Craft one to complete this quest."
     ],
     "groups": {
       "Create Addons": {
         "position": [
-          -20,
-          20
+          140,
+          280
         ]
       }
     },
@@ -63,10 +62,11 @@
     }
   },
   "settings": {
-    "unlockNotification": false,
-    "showDependencyArrow": false,
+    "showDependencyArrow": true,
     "repeatable": false,
+    "autoClaimRewards": false,
     "individual_progress": false,
-    "hidden": "LOCKED"
+    "hidden": "LOCKED",
+    "unlockNotification": false
   }
 }
